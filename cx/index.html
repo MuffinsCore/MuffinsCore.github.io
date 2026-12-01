@@ -17,6 +17,7 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
+
 body{
   margin:0;
   min-height:100vh;
@@ -32,11 +33,9 @@ body{
   background-attachment:fixed;
 }
 ::selection{background:rgba(124,156,255,.35)}
-.wrap{
-  max-width:760px;
-  margin:0 auto;
-  padding:0 20px 60px;
-}
+
+.wrap{max-width:760px; margin:0 auto; padding:0 20px 60px;}
+
 /* ---------- 页头 ---------- */
 .page-head{padding:40px 0 24px}
 .page-head h1{
@@ -51,17 +50,10 @@ body{
   background-clip:text;
   -webkit-text-fill-color:transparent;
 }
-.page-head .sub{
-  margin:0;
-  color:var(--muted);
-  font-size:.9rem;
-}
-/* ---------- 搜索框 ---------- */
-.search-bar{
-  position:relative;
-  margin:0 0 16px;
-}
+.page-head .sub{margin:0; color:var(--muted); font-size:.9rem;}
 
+/* ---------- 搜索框 ---------- */
+.search-bar{position:relative; margin:0 0 16px;}
 .search-input{
   width:100%;
   padding:14px 48px 14px 18px;
@@ -75,16 +67,13 @@ body{
   appearance:none;
   transition:border-color .2s, box-shadow .2s, background .2s;
 }
-
 .search-input::placeholder{color:#6f7789}
-
 .search-input:focus{
   outline:none;
   border-color:rgba(124,156,255,.6);
   background:rgba(0,0,0,.4);
   box-shadow:0 0 0 3px rgba(124,156,255,.16);
 }
-
 .search-input::-webkit-search-cancel-button{display:none}
 
 .search-clear{
@@ -92,45 +81,26 @@ body{
   right:10px;
   top:50%;
   transform:translateY(-50%);
-  width:28px;
-  height:28px;
-  display:grid;
-  place-items:center;
-  padding:0;
-  border:0;
-  border-radius:8px;
+  width:28px; height:28px;
+  display:grid; place-items:center;
+  padding:0; border:0; border-radius:8px;
   background:rgba(255,255,255,.08);
-  color:#b8c0d4;
-  font-size:.9rem;
-  line-height:1;
-  cursor:pointer;
+  color:#b8c0d4; font-size:.9rem; line-height:1; cursor:pointer;
   transition:background .2s, color .2s;
 }
-
 .search-clear:hover{background:rgba(255,255,255,.16); color:#fff}
 
 /* ---------- 统计 / 空状态 ---------- */
-.stat{
-  margin:0 0 18px;
-  color:var(--muted);
-  font-size:.84rem;
-}
-
+.stat{margin:0 0 18px; color:var(--muted); font-size:.84rem;}
 .empty{
-  margin:40px 0;
-  padding:32px 20px;
+  margin:40px 0; padding:32px 20px;
   border:1px dashed rgba(255,255,255,.12);
-  border-radius:14px;
-  text-align:center;
-  color:var(--muted);
-  font-size:.92rem;
+  border-radius:14px; text-align:center; color:var(--muted); font-size:.92rem;
 }
-
-.empty strong{color:#b8c0d4;font-weight:600}
+.empty strong{color:#b8c0d4; font-weight:600}
 
 /* ---------- 卡片 ---------- */
-.cards{display:grid; gap:16px}
-
+.cards{display:grid; gap:16px;}
 .student-card{
   padding:20px 22px;
   border:1px solid var(--line);
@@ -139,203 +109,223 @@ body{
   box-shadow:0 14px 44px -26px rgba(0,0,0,.95);
   transition:border-color .25s, transform .25s, opacity .25s;
 }
-
 .student-card:hover{
   border-color:rgba(255,255,255,.17);
   transform:translateY(-2px);
 }
-
-/* 已转出：整体压暗 */
 .student-card.is-out{opacity:.5}
 .student-card.is-out:hover{opacity:.75}
 
 .card-top{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:14px;
-  margin-bottom:14px;
+  display:flex; align-items:center; justify-content:space-between;
+  gap:14px; margin-bottom:14px;
 }
-
 .card-name{
-  margin:0;
-  font-size:1.75rem;
-  font-weight:750;
-  line-height:1.25;
-  letter-spacing:.02em;
-  color:#e8ecff;
-  word-break:break-word;
+  margin:0; font-size:1.65rem; font-weight:750; line-height:1.25;
+  letter-spacing:.02em; color:#e8ecff; word-break:break-word;
 }
 
 /* ---------- 徽章 ---------- */
 .badge{
-  display:inline-flex;
-  align-items:center;
-  flex:0 0 auto;
-  padding:4px 12px;
-  border:1px solid transparent;
-  border-radius:999px;
-  font-size:.78rem;
-  font-weight:650;
-  letter-spacing:.02em;
-  line-height:1.5;
-  white-space:nowrap;
+  display:inline-flex; align-items:center; flex:0 0 auto;
+  padding:4px 12px; border:1px solid transparent; border-radius:999px;
+  font-size:.78rem; font-weight:650; letter-spacing:.02em;
+  line-height:1.5; white-space:nowrap;
 }
-
 .badge-gold{color:#fcd34d; background:rgba(251,191,36,.14); border-color:rgba(251,191,36,.40)}
 .badge-green{color:#86efac; background:rgba(74,222,128,.12); border-color:rgba(74,222,128,.32)}
 .badge-red{color:#fca5a5; background:rgba(248,113,113,.12); border-color:rgba(248,113,113,.32)}
 
-/* ---------- 信息区 ---------- */
+/* ---------- 基础信息区 ---------- */
 .card-info{
-  display:grid;
-  grid-template-columns:repeat(2, minmax(0,1fr));
-  gap:10px 22px;
+  display:grid; grid-template-columns:repeat(2, minmax(0,1fr));
+  gap:10px 22px; padding-top:14px;
+  border-top:1px solid rgba(255,255,255,.06);
+}
+.info-item{
+  display:flex; gap:10px; font-size:.9rem; line-height:1.65;
+}
+.info-label{flex:0 0 auto; min-width:4.5em; color:var(--muted);}
+.info-value{color:var(--body); word-break:break-word;}
+
+/* ---------- 成绩区 ---------- */
+.card-scores{
+  margin-top:14px;
   padding-top:14px;
   border-top:1px solid rgba(255,255,255,.06);
 }
-
-.info-item{
-  display:flex;
-  gap:10px;
-  font-size:.9rem;
-  line-height:1.65;
+.score-header{
+  display:flex; justify-content:space-between; align-items:flex-end;
+  margin-bottom:10px;
 }
-
-.info-label{
-  flex:0 0 auto;
-  min-width:4.5em;
-  color:var(--muted);
+.score-title{
+  font-size:.85rem; color:var(--muted); font-weight:600; letter-spacing:.05em;
 }
-
-.info-value{
-  color:var(--body);
-  word-break:break-word;
+.score-total{
+  font-size:1.1rem; font-weight:800; color:#fcd34d;
 }
+.score-grid{
+  display:grid;
+  grid-template-columns:repeat(6, minmax(0,1fr));
+  gap:8px;
+}
+.score-item{
+  display:flex; flex-direction:column; gap:2px;
+  padding:8px 10px;
+  background:rgba(0,0,0,.2);
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,.04);
+}
+.score-label{
+  font-size:.72rem; color:var(--muted); letter-spacing:.05em;
+}
+.score-val{
+  display:flex; align-items:baseline; gap:6px; flex-wrap:wrap;
+}
+.score-num{
+  font-size:1rem; font-weight:700; color:var(--body);
+}
+.rank{
+  font-size:.7rem; color:#8b93a7; background:rgba(255,255,255,.06);
+  padding:1px 5px; border-radius:4px; white-space:nowrap;
+}
+.rank.high{color:#86efac; background:rgba(74,222,128,.1);}
+.rank.warn{color:#fca5a5; background:rgba(248,113,113,.1);}
 
 /* ---------- 页脚 ---------- */
 .page-foot{
-  margin-top:44px;
-  padding-top:20px;
+  margin-top:44px; padding-top:20px;
   border-top:1px solid var(--line);
-  color:#6f7789;
-  font-size:.82rem;
-  line-height:1.8;
+  color:#6f7789; font-size:.82rem; line-height:1.8;
 }
 
 /* ---------- 响应式 ---------- */
 @media (max-width:640px){
-  .wrap{padding:0 16px 48px}
-  .page-head{padding:32px 0 20px}
-  .student-card{padding:17px 17px}
-  .card-name{font-size:1.45rem}
-  .card-info{grid-template-columns:1fr; gap:8px}
-  .card-top{gap:10px}
+  .wrap{padding:0 16px 48px;}
+  .page-head{padding:32px 0 20px;}
+  .student-card{padding:17px 17px;}
+  .card-name{font-size:1.45rem;}
+  .card-info{grid-template-columns:1fr; gap:8px;}
+  .card-top{gap:10px;}
+  .score-grid{grid-template-columns:repeat(3, minmax(0,1fr));}
 }
 </style>
 </head>
 <body>
+
 <main class="wrap">
+
   <header class="page-head">
     <h1>查</h1>
-    <p class="sub">输入完整姓名（或拼音）后显示卡片</p>
+    <p class="sub">输入完整姓名、拼音或考号后显示信息卡片</p>
   </header>
+
   <div class="search-bar">
     <input class="search-input" id="search" type="text"
            placeholder="输入完整姓名或拼音，例如：张欲晓 / zyx / zhang yu xiao"
            autocomplete="off" spellcheck="false">
     <button class="search-clear" id="clear" type="button" aria-label="清空" hidden>✕</button>
   </div>
+
   <p class="stat" id="stat"></p>
+
   <div class="cards" id="cards"></div>
+
   <p class="empty" id="empty"></p>
+
   <footer class="page-foot">
-    <p>v0.2.3 最后编辑于2026年11月26日15:13</p>
+    <p>v0.3.1 最后编辑于2026年12月1日23:17</p>
     <p>查询需完全匹配姓名；也可用拼音全拼或首字母精确查询。</p>
   </footer>
+
 </main>
+
 <script>
-const STUDENTS_CSV = `name,pinyin,status,commute,gender,sf,rank,hobby
-张希乐,zhang xi le,founder,电动车,,学生,,
-李文嵩,li wen song,founder,电动车,,学生,,
-李宇涵,li yu han,founder,家长接送,,学生,,
-王海博,wang hai bo,founder,电动车,,学生,,
-陈柯绮,chen ke qi,founder,电动车,,学生,,
-付合政,fu he zheng,founder,自行车,,学生,,
-牛国旭,niu guo xu,founder,电动车,,学生,,
-李金灿,li jin can,founder,步行,,学生,,
-刘宇昌,liu yu chang,founder,家长接送,,学生,,
-刘美硕,liu mei shuo,founder,电动车,,学生,,
-袁新佑,yuan xin you,founder,电动车,,学生,,
-王守润,wang shou run,founder,电动车,,学生,,
-范泽正,fan ze zheng,founder,步行,,学生,,
-高诗棋,gao shi qi,founder,电动车,,学生,,
-李姿涵,li zi han,founder,电动车,,学生,,
-卢雅琪,lu ya qi,founder,电动车,,学生,,
-董家诚,dong jia cheng,founder,家长接送,,学生,,
-田昊德,tian hao de,founder,电动车,,学生,,
-王浩宇,wang hao yu,founder,电动车,,学生,,
-徐辛雅,xu xin ya,founder,电动车,,学生,,
-吴语萱,wu yu xuan,founder,步行,,学生,,
-刘士哲,liu shi zhe,founder,电动车,,学生,,
-朱哲宇,zhu zhe yu,founder,电动车,,班长,,
-王之硕,wang zhi shuo,Out,,,学生,,
-郭若涵,guo ruo han,founder,自行车,,学生,,
-李保文,li bao wen,founder,电动车,,学生,,
-王心悦,wang xin yue,founder,电动车,,学生,,
-姜宇泽,jiang yu ze,founder,电动车,,学生,,
-王锦溪,wang jin xi,founder,家长接送,,学生,,
-赵沛林,zhao pei lin,founder,电动车,,学生,,
-张民涛,zhang min tao,founder,步行,,学生,,
-刘凡可,liu fan ke,founder,电动车,,学生,,
-李梓萌,li zi meng,founder,电动车,,学生,,
-李欣怡,li xin yi,founder,电动车,,学生,,
-李祥屹,li xiang yi,founder,电动车,,学生,,
-李齐麟,li qi lin,founder,步行,,学生,,
-李宗涵,li zong han,founder,家长接送,,学生,,
-刘瑾萱,liu jin xuan,founder,电动车,,学生,,
-刘佳鑫,liu jia xin,founder,电动车,,学生,,
-杨宗洁,yang zong jie,founder,步行,,学生,,
-姜自轩,jiang zi xuan,founder,家长接送,,学生,,
-杜沛文,du pei wen,founder,自行车,,学生,,
-许梓墨,xu zi mo,founder,电动车,,学生,,
-邱佳印,qiu jia yin,founder,电动车,,学生,,
-赵婧琪,zhao jing qi,founder,自行车,,学生,,
-孙悦彤,sun yue tong,founder,电动车,,学生,,
-叶晁煊,ye chao xuan,founder,电动车,,学生,,
-刘雨泽,liu yu ze,founder,电动车,,学生,,
-付高艺,fu gao yi,founder,家长接送,,学生,,男娘
-王先法,wang xian fa,founder,自行车,,学生,,
-金佳卉,jin jia hui,founder,电动车,,学生,,
-张欲晓,zhang yu xiao,In,未知,男,班主任，化学,,
-樊林生,fan lin sheng,founder,丰田/自行车,男,班主任，物理,,
-石步华,shi bu hua,founder,,女,语文,,
-田晨,tian chen,founder,,女,英语,,
-马艳华,ma yan hua,founder,,女,数学,,
-庞雷,pang lei,founder,,女,生物,,
-边富洋,bian fu yang,In,,男,历史,,
-赵淑华,zhao shu hua,In,,女,地理,,
-宋淑敬,song shu jing,In,,女,政治,,
-闫如月,yan ru yue,Out,,女,化学,,`;
+const STUDENTS_CSV = `name,pinyin,status,disable_commute,gender,sf,rank,hobby,id,chinese,c_rank,math,m_rank,english,e_rank,physics,p_rank,chemistry,h_rank,biology,b_rank,total
+张希乐,zhang xi le,founder,电动车,,学生,,,801011394,104,290,94,132,119,59,86,89,71,329,73,400,545.5
+李文嵩,li wen song,founder,电动车,,学生,,,801011338,105,222,99,87,133,2,90,59,88,61,97,7,611.5
+李宇涵,li yu han,founder,家长接送,,学生,,,801011314,117,2,92,142,134,1,81,161,93,33,96,18,612
+王海博,wang hai bo,founder,电动车,,学生,,,801011348,106,177,117,26,93,299,79,199,92,37,92,57,578.5
+陈柯绮,chen ke qi,founder,电动车,,学生,,,801011328,110,45,89,160,110,115,92,36,75,224,94,35,569.5
+付合政,fu he zheng,founder,自行车,,学生,,,801011380,108,92,79,281,96,265,68,551,79,138,92,57,521
+牛国旭,niu guo xu,founder,电动车,,学生,,,801011352,101,477,124,14,78,589,86,89,94,28,92,57,574.5
+李金灿,li jin can,founder,步行,,学生,,,801011344,108,114,102,74,122,43,87,80,81,124,87,118,586
+刘宇昌,liu yu chang,founder,家长接送,,学生,,,801011312,107,133,111,48,117,68,87,80,95,24,98,2,614
+刘美硕,liu mei shuo,founder,电动车,,学生,,,801011376,113,11,90,155,98,230,77,253,68,394,90,88,535.5
+袁新佑,yuan xin you,founder,电动车,,学生,,,801011324,102,390,132,4,110,119,89,65,89,53,95,27,616
+王守润,wang shou run,founder,电动车,,学生,,,801011332,108,92,99,92,99,224,87,80,95,24,96,18,583
+范泽正,fan ze zheng,founder,步行,,学生,,,801011340,109,63,61,607,86,417,68,551,70,350,67,573,460.5
+高诗棋,gao shi qi,founder,电动车,,学生,,,801011322,110,45,87,182,123,37,77,253,87,69,85,147,567.5
+李姿涵,li zi han,founder,电动车,,学生,,,801011360,110,37,110,50,111,104,83,131,83,101,91,77,587.5
+卢雅琪,lu ya qi,founder,电动车,,学生,,,801011316,115,5,93,136,111,104,76,285,89,53,98,2,581
+董家诚,dong jia cheng,founder,家长接送,,学生,,,801011370,115,5,107,61,98,238,90,59,72,294,92,57,572.5
+田昊德,tian hao de,founder,电动车,,学生,,,801011386,104,290,91,150,116,71,76,285,79,138,81,201,546
+王浩宇,wang hao yu,founder,电动车,,学生,,,801011318,101,449,82,236,115,80,92,36,85,83,87,118,561.5
+徐辛雅,xu xin ya,founder,电动车,,学生,,,801011326,113,11,108,56,127,11,83,131,92,37,97,7,619
+吴语萱,wu yu xuan,founder,步行,,学生,,,801011372,103,327,111,48,116,73,77,253,86,78,96,18,588
+刘士哲,liu shi zhe,founder,电动车,,学生,,,801011396,103,327,73,367,119,57,92,36,71,329,78,260,536
+朱哲宇,zhu zhe yu,founder,电动车,,班长,,,801011388,99,622,101,78,103,176,89,65,89,53,82,189,562
+王之硕,wang zhi shuo,Out,,,学生,,,,
+郭若涵,guo ruo han,founder,自行车,,学生,,,801011358,103,353,88,172,121,47,83,131,81,124,92,57,567.5
+李保文,li bao wen,founder,电动车,,学生,,,801011306,118,1,97,106,126,17,86,89,77,170,95,27,598
+王心悦,wang xin yue,founder,电动车,,学生,,,801011310,110,45,120,23,128,9,84,120,98,4,95,27,634.5
+姜宇泽,jiang yu ze,founder,电动车,,学生,,,801011308,107,133,123,18,126,17,80,178,96,19,95,27,626
+王锦溪,wang jin xi,founder,家长接送,,学生,,,801011390,102,423,95,121,114,87,70,469,76,200,71,454,526.5
+赵沛林,zhao pei lin,founder,电动车,,学生,,,801011382,108,92,109,53,109,121,81,161,85,83,93,47,585
+张民涛,zhang min tao,founder,步行,,学生,,,801011320,109,63,112,43,130,6,80,178,97,10,90,88,617.5
+刘凡可,liu fan ke,founder,电动车,,学生,,,801011336,103,327,102,74,115,80,89,65,89,53,93,47,590.5
+李梓萌,li zi meng,founder,电动车,,学生,,,801011346,105,222,106,63,114,87,86,89,84,92,90,88,584.5
+李欣怡,li xin yi,founder,电动车,,学生,,,801011302,108,114,94,129,126,17,83,131,87,69,94,35,591
+李祥屹,li xiang yi,founder,电动车,,学生,,,801011378,101,477,101,78,110,115,91,52,90,51,80,213,572.5
+李齐麟,li qi lin,founder,步行,,学生,,,801011374,106,177,107,61,120,53,63,824,75,224,94,35,564.5
+李宗涵,li zong han,founder,家长接送,,学生,,,801011366,104,290,98,98,114,87,86,89,83,101,96,18,580
+刘瑾萱,liu jin xuan,founder,电动车,,学生,,,801011368,109,63,90,156,112,97,81,161,77,170,86,137,554.5
+刘佳鑫,liu jia xin,Out,电动车,,学生,,,,
+杨宗洁,yang zong jie,founder,步行,,学生,,,801011342,106,177,98,104,103,168,83,131,77,170,87,118,553.5
+姜自轩,jiang zi xuan,founder,家长接送,,学生,,,801011354,91,-,118,25,110,119,77,253,91,49,90,88,576
+杜沛文,du pei wen,founder,自行车,,学生,,,801011384,107,161,50,832,86,426,69,511,67,433,81,201,458.5
+许梓墨,xu zi mo,founder,电动车,,学生,,,801011362,100,509,103,70,91,352,92,36,83,101,85,147,553
+邱佳印,qiu jia yin,founder,电动车,,学生,,,801011304,108,114,68,453,125,22,84,120,93,33,92,57,569.5
+赵婧琪,zhao jing qi,founder,自行车,,学生,,,801011392,108,92,78,289,112,97,84,120,73,266,75,353,530
+孙悦彤,sun yue tong,founder,电动车,,学生,,,801011356,103,353,65,528,108,127,67,613,77,170,86,137,505
+叶晁煊,ye chao xuan,founder,电动车,,学生,,,801011398,95,858,56,710,97,252,58,-,74,237,80,213,459.5
+刘雨泽,liu yu ze,founder,电动车,,学生,,,801011350,99,586,86,198,118,65,94,19,96,19,94,35,586
+付高艺,fu gao yi,founder,家长接送,,学生,,男娘,801011334,107,161,120,24,123,37,86,89,88,61,89,100,611.5
+王先法,wang xian fa,founder,自行车,,学生,,,801011330,101,449,114,35,112,97,91,52,92,37,92,57,602
+金佳卉,jin jia hui,founder,电动车,,学生,,,801011364,100,509,83,221,114,84,75,320,67,433,87,118,526
+薛敬岳,xue jing yue,founder,,,,,,801011300,117,2,130,5,131,3,93,28,99,1,95,27,665
+张欲晓,zhang yu xiao,In,未知,男,班主任，化学,,,,
+樊林生,fan lin sheng,founder,丰田/自行车,男,班主任，物理,,,,
+石步华,shi bu hua,founder,,女,语文,,,,
+田晨,tian chen,founder,,女,英语,,,,
+马艳华,ma yan hua,founder,,女,数学,,,,
+庞雷,pang lei,founder,,女,生物,,,,
+边富洋,bian fu yang,In,,男,历史,,,,
+赵淑华,zhao shu hua,In,,女,地理,,,,
+宋淑敬,song shu jing,In,,女,政治,,,,
+闫如月,yan ru yue,Out,,女,化学,,,,`;
+
+/* =================================================================
+ * 数据解析
+ * ================================================================= */
 function parseCSV(text) {
   const lines = text.trim().split(/\r?\n/);
   const header = lines.shift().split(',').map(s => s.trim());
 
-  const EMPTY_KEYS = ['gender', 'sf', 'rank', 'hobby'];
-
   return lines.filter(line => line.trim()).map(line => {
+    // 防止 CSV 中因为漏写逗号导致列错位，这里确保长度与表头一致
     const cells = line.split(',').map(s => s.trim());
+    while (cells.length < header.length) cells.push('');
     const row = {};
     header.forEach((key, i) => {
       row[key] = cells[i] || '';
     });
-    EMPTY_KEYS.forEach(key => {
-      if (row[key] === undefined) row[key] = '';
-    });
     return row;
   });
 }
+
 const STUDENTS = parseCSV(STUDENTS_CSV);
+
 const FIELDS = [
   { key: 'commute', label: '上下学方式' },
   { key: 'gender',  label: '性别' },
@@ -343,44 +333,68 @@ const FIELDS = [
   { key: 'rank',    label: '排名' },
   { key: 'hobby',   label: '备注' }
 ];
+
 const STATUS = {
-  founder:     { text: '创班成员', cls: 'badge-gold'  },
-  In:  { text: '后来的',   cls: 'badge-green' },
-  Out: { text: '已切割',   cls: 'badge-red'   }
+  founder: { text: '创班成员', cls: 'badge-gold'  },
+  In:      { text: '后来的',   cls: 'badge-green' },
+  Out:     { text: '已切割',   cls: 'badge-red'   }
 };
+
+/* =================================================================
+ * 查询逻辑与渲染
+ * ================================================================= */
 (function () {
   var inputEl = document.getElementById('search');
   var clearEl = document.getElementById('clear');
   var cardsEl = document.getElementById('cards');
   var statEl  = document.getElementById('stat');
   var emptyEl = document.getElementById('empty');
+  
   var NAME_KEY = 'name';
+
   function esc(v) {
     return String(v).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+
   function normalize(s) {
     return String(s == null ? '' : s).replace(/\s+/g, '').toLowerCase();
   }
+
   function pinyinForms(st) {
     var p = String(st.pinyin || '').trim().toLowerCase();
     if (!p) return [];
-    var forms = [p.replace(/\s+/g, '')];   // 全拼：
+    var forms = [p.replace(/\s+/g, '')];
     var parts = p.split(/\s+/).filter(Boolean);
     if (parts.length > 1) {
-      forms.push(parts.map(function (x) { return x.charAt(0); }).join('')); // 首字母：
+      forms.push(parts.map(function (x) { return x.charAt(0); }).join(''));
     }
     return forms;
   }
+
   function isMatch(st, q) {
     if (!q) return false;
     if (normalize(st[NAME_KEY]) === q) return true;
+    if (st.id && normalize(st.id) === q) return true; // 支持考号查询
     return pinyinForms(st).some(function (f) { return f === q; });
   }
+
+  // 根据排名返回颜色样式
+  function rankClass(r) {
+    if (!r || r === '-') return '';
+    var n = parseInt(r, 10);
+    if (isNaN(n)) return '';
+    if (n <= 50) return 'high';
+    if (n >= 500) return 'warn';
+    return '';
+  }
+
   function renderCard(st) {
     var statusKey = String(st.status || '').trim();
     var meta = STATUS[statusKey] || { text: statusKey || '未知', cls: 'badge-gold' };
+
+    // 1. 渲染基础信息
     var infoHTML = FIELDS
       .filter(function (f) {
         var v = st[f.key];
@@ -393,37 +407,85 @@ const STATUS = {
                '</div>';
       })
       .join('');
+
+    // 2. 渲染成绩（只有存在成绩即 st.total 存在时才渲染）
+    var scoreHTML = '';
+    if (st.total && st.total.trim() !== '') {
+      scoreHTML = `
+        <div class="card-scores">
+          <div class="score-header">
+            <span class="score-title">考试成绩</span>
+            <span class="score-total">总分 ${esc(st.total)}</span>
+          </div>
+          <div class="score-grid">
+            <div class="score-item">
+              <span class="score-label">语文</span>
+              <div class="score-val"><span class="score-num">${esc(st.chinese)}</span><span class="rank ${rankClass(st.c_rank)}">${esc(st.c_rank)}</span></div>
+            </div>
+            <div class="score-item">
+              <span class="score-label">数学</span>
+              <div class="score-val"><span class="score-num">${esc(st.math)}</span><span class="rank ${rankClass(st.m_rank)}">${esc(st.m_rank)}</span></div>
+            </div>
+            <div class="score-item">
+              <span class="score-label">外语</span>
+              <div class="score-val"><span class="score-num">${esc(st.english)}</span><span class="rank ${rankClass(st.e_rank)}">${esc(st.e_rank)}</span></div>
+            </div>
+            <div class="score-item">
+              <span class="score-label">物理</span>
+              <div class="score-val"><span class="score-num">${esc(st.physics)}</span><span class="rank ${rankClass(st.p_rank)}">${esc(st.p_rank)}</span></div>
+            </div>
+            <div class="score-item">
+              <span class="score-label">化学</span>
+              <div class="score-val"><span class="score-num">${esc(st.chemistry)}</span><span class="rank ${rankClass(st.h_rank)}">${esc(st.h_rank)}</span></div>
+            </div>
+            <div class="score-item">
+              <span class="score-label">生物</span>
+              <div class="score-val"><span class="score-num">${esc(st.biology)}</span><span class="rank ${rankClass(st.b_rank)}">${esc(st.b_rank)}</span></div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // 3. 组合返回卡片
     return '<article class="student-card' +
              (statusKey === 'Out' ? ' is-out' : '') + '">' +
              '<div class="card-top">' +
-               '<h2 class="card-name">' + esc(st[NAME_KEY]) + '</h2>' +
+               '<h2 class="card-name">' + esc(st[NAME_KEY]) + (st.id ? `<span class="meta" style="font-size:.8rem;color:var(--muted);font-weight:400;margin-left:8px;">${esc(st.id)}</span>` : '') + '</h2>' +
                '<span class="badge ' + meta.cls + '">' + esc(meta.text) + '</span>' +
              '</div>' +
              (infoHTML ? '<div class="card-info">' + infoHTML + '</div>' : '') +
+             scoreHTML +
            '</article>';
   }
+
   function render() {
     var q = normalize(inputEl.value);
     clearEl.hidden = !inputEl.value;
+
     if (!q) {
       cardsEl.innerHTML = '';
       statEl.textContent = '';
       emptyEl.hidden = false;
-      emptyEl.innerHTML = '请输入<strong>完整姓名</strong>后查看同学卡片。';
+      emptyEl.innerHTML = '请输入<strong>姓名、考号或拼音</strong>后查看信息卡片。';
       return;
     }
+
     var list = STUDENTS.filter(function (s) { return isMatch(s, q); });
+
     if (list.length === 0) {
       cardsEl.innerHTML = '';
       statEl.textContent = '';
       emptyEl.hidden = false;
-      emptyEl.innerHTML = '未找到完全匹配的同学。<br>请检查姓名是否完整准确，或换用拼音全拼 / 首字母';
+      emptyEl.innerHTML = '未找到匹配的人员。<br>请检查姓名、考号是否完整准确，或换用拼音全拼 / 首字母';
       return;
     }
+
     emptyEl.hidden = true;
-    statEl.textContent = '找到 ' + list.length + ' 位同学';
+    statEl.textContent = '找到 ' + list.length + ' 位人员';
     cardsEl.innerHTML = list.map(renderCard).join('');
   }
+
   inputEl.addEventListener('input', render);
   clearEl.addEventListener('click', function () {
     inputEl.value = '';
@@ -436,6 +498,7 @@ const STATUS = {
       render();
     }
   });
+
   render();
 })();
 </script>
